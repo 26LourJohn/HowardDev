@@ -1,0 +1,54 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<script type="text/javascript" src="26lrClock.js"></script>
+<title>HowardDev.com</title>
+<style>
+
+body {
+	font-size:1.2em;
+	background: #000;
+  font-family: Tahoma, 'Geneva', Verdana;
+  color:#ddf;
+}
+a {color:#88e;}
+
+</style>
+
+</head>
+
+<body>
+  <span style="float:left;margin:2em">
+    <p><a href="https://26lourjohn.github.io/26lrClock/26lrClock.html"><img src="26lrClock.jpeg" alt="icon" align="left" height="120px"/></p>
+  	<p><img src="26lrClockScreenshot.jpeg" alt="screenshot" border="1px" style="width:90px;margin:20px" /></a></p>
+	  <p><a href="https://26lourjohn.github.io/26lrClock/26lrClock.html">Install 26lr Clock App</a></p>
+	  <p><a href="26lrSundial.html">26lr Sundial</a></p>
+	  <p><a href="26lrCalendar.html">26lr Calendar</a></p>
+		<p><a href="mailto:info@howarddev.com">info@howarddev.com</a></p>
+ </span>
+ <span class="description">
+    <p>26lrClock uses 26 letters to tell DATE:TIME.</p>
+    <p><span id="lrclock"></span></p>
+    <p>There are 26 Lours in a Day.</p>
+    <p>:A is 12:00 PM UTC. (Noon in London, 7AM EST)</p>
+    <p>Each Lour is ~55 Minutes long.</p>
+    <p>There are 26 Linutes in a Lour (each ~2 minutes)</p>
+    <p>Leconds are ~5 seconds, Licros 189 ms, and Lanos 7 ms.<p>  
+    <p>:A is 12 Noon in London, 7:00 AM EST, 10 AM PST</p>
+ 		<p>Based of the Julian Date (<span id="JulianDay"></span>)</p>
+    <p>The first digit goes up to 7 Days A: to G: (Monday-Sunday) </p>
+    <p>26 Weeks is a Lear (~6 Months).</p>
+		<p>26 Lears is a Lecade (~13 Years), 26 Lecades is a Lentury (~336 Years).</p>
+		<p>The 21st Lentury U began November 25, 2024!</p>
+</span>
+</body>
+
+<script>
+setInterval(function() {
+	//functions defined in 26lrClock.js
+  document.getElementById('lrclock').innerText = new Date().to26lr();
+  document.getElementById('JulianDay').innerText = new Date().toJulian();
+}, 7);
+</script>
+</html>
+
